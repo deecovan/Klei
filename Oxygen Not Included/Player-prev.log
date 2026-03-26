@@ -1,0 +1,159 @@
+Mono path[0] = 'C:/Games/OxygenNotIncluded/OxygenNotIncluded_Data/Managed'
+Mono config path = 'C:/Games/OxygenNotIncluded/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.3.5f2 (3fa8bc678cb0)
+[Subsystems] Discovering subsystems at path C:/Games/OxygenNotIncluded/OxygenNotIncluded_Data/UnitySubsystems
+[D3D12 Device Filter] Vendor Name: ATI
+[D3D12 Device Filter] Device Name: AMD Radeon(TM) Graphics
+[D3D12 Device Filter] Driver Version: 32.0.21043.1005
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 7010 MB
+[D3D12 Device Filter] Processor Count: 16
+[D3D12 Device Filter] Device Type: Integrated
+[D3D12 Device Filter] D3D12 API denied by user filter(s): {"Vendor": "ATI", "Device Type:": Integrated}, but allowed by user filter(s): {"Feature Level Comparator": Greater Than Or Equal To"Feature Level": "12.2", "Device Type:": Integrated}
+GfxDevice: creating device client; kGfxThreadingModeClientWorkerJobs
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon(TM) Graphics (ID=0x1681)
+    Vendor:   ATI
+    VRAM:     7010 MB
+    Driver:   32.0.21043.1005
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.194 seconds
+- Finished resetting the current domain, in  0.004 seconds
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initializing input.
+<RI> Input initialized.
+UnloadTime: 0.391100 ms
+[21:45:20.976] [1] [INFO] Applying resolution 1280x800 @60hz (fullscreen: FullScreenWindow)
+[21:45:20.983] [1] [INFO] Low Res Textures? Yes
+[21:45:21.000] [1] [INFO] Date: 03/20/2026 23:45:20
+[21:45:21.000] [1] [INFO] Build: ??-718328-? (release)
+[21:45:21.003] [1] [INFO] Creating SteamManager.
+[21:45:21.016] [1] [INFO] DistributionPlatform initialized.
+[21:45:21.016] [1] [INFO] -----------------------------------------------------------
+[21:45:21.021] [1] [INFO] Build: U58-718328-SCRPN (release)
+[21:45:21.021] [1] [INFO] -----------------------------------------------------------
+[21:45:21.021] [1] [INFO] DLC Information
+[21:45:21.023] [1] [INFO] - COSMETIC1_ID loaded: True
+[21:45:21.023] [1] [INFO] - DLC4_ID loaded: True
+[21:45:21.023] [1] [INFO] - DLC3_ID loaded: True
+[21:45:21.023] [1] [INFO] - DLC2_ID loaded: True
+[21:45:21.023] [1] [INFO] - EXPANSION1_ID loaded: True
+[21:45:21.023] [1] [INFO] -----------------------------------------------------------
+[21:45:23.749] [1] [INFO] Loading Expansion1 assets from bundle
+[21:45:26.553] [1] [INFO] Loading DLC DLC2_ID assets from bundle
+[21:45:27.259] [1] [INFO] Loading DLC DLC3_ID assets from bundle
+[21:45:27.944] [1] [INFO] Loading DLC DLC4_ID assets from bundle
+[21:45:28.486] [1] [INFO] Loading DLC COSMETIC1_ID assets from bundle
+SYSTEM INFO:
+    Platform=WindowsPlayer
+    OSname=Windows 11  (10.0.26200)
+    OSversion=10.0.26200.0
+    CPUmodel=83K7 (LENOVO)
+    CPUdeviceType=Desktop
+    CPUarch=AMD64
+    ProcBits=64
+    CPUcount=16
+    CPUtype=AMD Ryzen 7 7735HS with Radeon Graphics 
+    SystemMemoryMegs=14020
+    GPUgraphicsDeviceID=5761
+    GPUname=AMD Radeon(TM) Graphics
+    GPUgraphicsDeviceType=Direct3D11
+    GPUgraphicsDeviceVendor=ATI
+    GPUgraphicsDeviceVendorID=4098
+    GPUgraphicsDeviceVersion=Direct3D 11.0 [level 11.1]
+    GPUmemoryMegs=7010
+    GPUgraphicsMultiThreaded=False
+    GPUgraphicsShaderLevel=50
+    GPUmaxTextureSize=16384
+    GPUnpotSupport=Full
+    GPUsupportedRenderTargetCount=8
+    GPUsupports2DArrayTextures=True
+    GPUsupports3DTextures=True
+    GPUsupportsComputeShaders=True
+    GPUsupportsImageEffects=True
+    GPUsupportsInstancing=True
+    GPUsupportsRenderToCubemap=True
+    GPUsupportsShadows=True
+    GPUsupportsSparseTextures=True
+    GPUcopyTextureSupport=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture
+    System Language=Russian
+[21:45:28.849] [1] [INFO] Initializing at 2026-03-20 21:45:28.849
+[21:45:28.849] [1] [INFO] Save path: C:\Users\cheva\Documents\Klei\OxygenNotIncluded
+[21:45:29.530] [1] [INFO] Using builtin mod system.
+[21:45:29.570] [1] [INFO] Localization.Initialize!
+[21:45:29.570] [1] [INFO] Localization Initialize... Preinstalled localization
+[21:45:29.570] [1] [INFO]  ->  ru_klei
+[21:45:29.618] [1] [INFO]  -> Locale is now  ru:Russian:LeftToRight:RobotoCondensed-Regular
+[21:45:30.277] [1] [INFO] TRANSLATION ERROR! The following do not have the same amount of <link> tags as the english string which can cause nested link errors:
+	STRINGS.BUILDINGS.PREFABS.TELESCOPE.EFFECT
+	STRINGS.BUILDINGS.PREFABS.MILKINGSTATION.EFFECT
+
+[21:45:30.397] [1] [INFO] Test Data Location / docs / C:\Users\cheva\Documents\Klei\OxygenNotIncluded
+[21:45:30.397] [1] [INFO] Test Data Location / local / C:\Users\cheva\AppData\Local\Klei\OxygenNotIncluded
+[21:45:30.408] [1] [INFO] Test Data Locations / C:\Users\cheva\Documents\Klei\OxygenNotIncluded\test / write True / read True / removed True
+[21:45:30.408] [1] [INFO] Test Data Locations / C:\Users\cheva\AppData\Local\Klei\OxygenNotIncluded\test / write True / read True / removed True
+[21:45:30.409] [1] [INFO] Logged into Steam with ID:76561198919251569, NAME:Noob
+[21:45:30.409] [1] [INFO] [Account] Requesting auth ticket from Steam
+[21:45:30.531] [6] [WARNING] 23:45:30 KleiAccount: Exception getting Request Stream:Error: NameResolutionFailure
+[21:45:30.535] [6] [WARNING] 23:45:30 KleiAccount: Exception (retrying in 16 seconds): Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.HttpWebRequest.GetRequestStream () [0x00016] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at ThreadedHttps`1[T].Send (System.Byte[] byteArray, System.Boolean isForce) [0x000c6] in <ba937567317f4bd09b3d9406b79d7e98>:0 
+[21:45:33.553] [8] [INFO] World settings reload complete!
+Unloading 5 Unused Serialized files (Serialized files now loaded: 5)
+Unloading 6705 unused Assets to reduce memory usage. Loaded Objects now: 78603.
+Total: 110.312700 ms (FindLiveObjects: 9.419700 ms CreateObjectMapping: 5.530900 ms MarkObjects: 91.440300 ms  DeleteObjects: 3.921000 ms)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 5)
+UnloadTime: 7.417400 ms
+Curl error 6: Could not resolve host: motd.klei.com
+[21:45:38.241] [1] [WARNING] MOTD Error: failed to fetch web motd. Cannot resolve destination host
+[21:45:38.241] [1] [WARNING] MOTD Error: failed to get web motd json
+[21:45:38.242] [1] [WARNING] MOTD Error: failed to get valid motd data, hiding ui.
+Unloading 2 unused Assets to reduce memory usage. Loaded Objects now: 82827.
+Total: 91.749900 ms (FindLiveObjects: 5.810300 ms CreateObjectMapping: 2.458500 ms MarkObjects: 83.236100 ms  DeleteObjects: 0.244100 ms)
+
+[21:45:38.337] [1] [INFO] -- MAIN MENU -- 
+[21:45:38.535] [1] [INFO] Checking which steam branch we're on. Got: [public]
+[21:45:38.604] [1] [INFO] Screen resolution updated, saving values to prefs: 1280x800 @ 60, fullscreen: FullScreenWindow
+[21:45:46.542] [6] [WARNING] 23:45:46 KleiAccount: Exception getting Request Stream:Error: NameResolutionFailure
+[21:45:46.543] [6] [WARNING] 23:45:46 KleiAccount: Exception (retrying in 32 seconds): Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.HttpWebRequest.GetRequestStream () [0x00016] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at ThreadedHttps`1[T].Send (System.Byte[] byteArray, System.Boolean isForce) [0x000c6] in <ba937567317f4bd09b3d9406b79d7e98>:0 
+[21:45:53.267] [1] [INFO]  -> Locale is now  ru:Russian:LeftToRight:RobotoCondensed-Regular
+[21:45:53.956] [1] [INFO] TRANSLATION ERROR! The following have mismatched <link> tags:
+	STRINGS.CODEX.MISC.TIP_ICON.FARMING3_SKILL.TOOLTIP
+
+[21:45:53.956] [1] [INFO] TRANSLATION ERROR! The following do not have the same amount of <link> tags as the english string which can cause nested link errors:
+	STRINGS.BUILDINGS.PREFABS.CLUSTERTELESCOPEENCLOSED.EFFECT
+	STRINGS.UI.UISIDESCREENS.CLUSTERDESTINATIONSIDESCREEN.FIRSTAVAILABLE
+	STRINGS.ROOMS.TYPES.BIONICUPKEEP.DESCRIPTION
+	STRINGS.ROOMS.TYPES.BIONICUPKEEP.TOOLTIP
+	STRINGS.DUPLICANTS.MODIFIERS.ROOMBIONICUPKEEP.TOOLTIP
+
+[21:45:54.051] [1] [INFO] Restarting
+	exe (C:\Games\OxygenNotIncluded\OxygenNotIncluded.exe)
+	full (C:\Games\OxygenNotIncluded\OxygenNotIncluded.exe)
+	dir (C:\Games\OxygenNotIncluded)
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.

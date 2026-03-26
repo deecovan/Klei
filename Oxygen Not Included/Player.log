@@ -1,0 +1,403 @@
+Mono path[0] = 'C:/Games/OxygenNotIncluded/OxygenNotIncluded_Data/Managed'
+Mono config path = 'C:/Games/OxygenNotIncluded/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.3.5f2 (3fa8bc678cb0)
+[Subsystems] Discovering subsystems at path C:/Games/OxygenNotIncluded/OxygenNotIncluded_Data/UnitySubsystems
+[D3D12 Device Filter] Vendor Name: ATI
+[D3D12 Device Filter] Device Name: AMD Radeon(TM) Graphics
+[D3D12 Device Filter] Driver Version: 32.0.21043.1005
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 7010 MB
+[D3D12 Device Filter] Processor Count: 16
+[D3D12 Device Filter] Device Type: Integrated
+[D3D12 Device Filter] D3D12 API denied by user filter(s): {"Vendor": "ATI", "Device Type:": Integrated}, but allowed by user filter(s): {"Feature Level Comparator": Greater Than Or Equal To"Feature Level": "12.2", "Device Type:": Integrated}
+GfxDevice: creating device client; kGfxThreadingModeClientWorkerJobs
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon(TM) Graphics (ID=0x1681)
+    Vendor:   ATI
+    VRAM:     7010 MB
+    Driver:   32.0.21043.1005
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.180 seconds
+- Finished resetting the current domain, in  0.004 seconds
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initializing input.
+<RI> Input initialized.
+UnloadTime: 0.389900 ms
+[21:45:58.190] [1] [INFO] Applying resolution 1280x800 @60hz (fullscreen: FullScreenWindow)
+[21:45:58.198] [1] [INFO] Low Res Textures? Yes
+[21:45:58.213] [1] [INFO] Date: 03/20/2026 23:45:58
+[21:45:58.213] [1] [INFO] Build: ??-718328-? (release)
+[21:45:58.216] [1] [INFO] Creating SteamManager.
+[21:45:58.229] [1] [INFO] DistributionPlatform initialized.
+[21:45:58.229] [1] [INFO] -----------------------------------------------------------
+[21:45:58.234] [1] [INFO] Build: U58-718328-SCRPN (release)
+[21:45:58.234] [1] [INFO] -----------------------------------------------------------
+[21:45:58.234] [1] [INFO] DLC Information
+[21:45:58.237] [1] [INFO] - COSMETIC1_ID loaded: True
+[21:45:58.237] [1] [INFO] - DLC4_ID loaded: True
+[21:45:58.237] [1] [INFO] - DLC3_ID loaded: True
+[21:45:58.237] [1] [INFO] - DLC2_ID loaded: True
+[21:45:58.237] [1] [INFO] - EXPANSION1_ID loaded: True
+[21:45:58.237] [1] [INFO] -----------------------------------------------------------
+[21:46:00.975] [1] [INFO] Loading Expansion1 assets from bundle
+[21:46:03.818] [1] [INFO] Loading DLC DLC2_ID assets from bundle
+[21:46:04.524] [1] [INFO] Loading DLC DLC3_ID assets from bundle
+[21:46:05.201] [1] [INFO] Loading DLC DLC4_ID assets from bundle
+[21:46:05.747] [1] [INFO] Loading DLC COSMETIC1_ID assets from bundle
+SYSTEM INFO:
+    Platform=WindowsPlayer
+    OSname=Windows 11  (10.0.26200)
+    OSversion=10.0.26200.0
+    CPUmodel=83K7 (LENOVO)
+    CPUdeviceType=Desktop
+    CPUarch=AMD64
+    ProcBits=64
+    CPUcount=16
+    CPUtype=AMD Ryzen 7 7735HS with Radeon Graphics 
+    SystemMemoryMegs=14020
+    GPUgraphicsDeviceID=5761
+    GPUname=AMD Radeon(TM) Graphics
+    GPUgraphicsDeviceType=Direct3D11
+    GPUgraphicsDeviceVendor=ATI
+    GPUgraphicsDeviceVendorID=4098
+    GPUgraphicsDeviceVersion=Direct3D 11.0 [level 11.1]
+    GPUmemoryMegs=7010
+    GPUgraphicsMultiThreaded=False
+    GPUgraphicsShaderLevel=50
+    GPUmaxTextureSize=16384
+    GPUnpotSupport=Full
+    GPUsupportedRenderTargetCount=8
+    GPUsupports2DArrayTextures=True
+    GPUsupports3DTextures=True
+    GPUsupportsComputeShaders=True
+    GPUsupportsImageEffects=True
+    GPUsupportsInstancing=True
+    GPUsupportsRenderToCubemap=True
+    GPUsupportsShadows=True
+    GPUsupportsSparseTextures=True
+    GPUcopyTextureSupport=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture
+    System Language=Russian
+[21:46:06.113] [1] [INFO] Initializing at 2026-03-20 21:46:06.113
+[21:46:06.113] [1] [INFO] Save path: C:\Users\cheva\Documents\Klei\OxygenNotIncluded
+[21:46:06.796] [1] [INFO] Using builtin mod system.
+[21:46:06.835] [1] [INFO] Localization.Initialize!
+[21:46:06.835] [1] [INFO] Localization Initialize... Preinstalled localization
+[21:46:06.835] [1] [INFO]  ->  ko_klei
+[21:46:06.876] [1] [INFO]  -> Locale is now  ru:Russian:LeftToRight:RobotoCondensed-Regular
+[21:46:07.519] [1] [INFO] TRANSLATION ERROR! The following have mismatched <link> tags:
+	STRINGS.CODEX.MISC.TIP_ICON.FARMING3_SKILL.TOOLTIP
+
+[21:46:07.519] [1] [INFO] TRANSLATION ERROR! The following do not have the same amount of <link> tags as the english string which can cause nested link errors:
+	STRINGS.ROOMS.TYPES.BIONICUPKEEP.DESCRIPTION
+	STRINGS.ROOMS.TYPES.BIONICUPKEEP.TOOLTIP
+	STRINGS.DUPLICANTS.MODIFIERS.ROOMBIONICUPKEEP.TOOLTIP
+
+[21:46:07.632] [1] [INFO] Test Data Location / docs / C:\Users\cheva\Documents\Klei\OxygenNotIncluded
+[21:46:07.632] [1] [INFO] Test Data Location / local / C:\Users\cheva\AppData\Local\Klei\OxygenNotIncluded
+[21:46:07.635] [1] [INFO] Test Data Locations / C:\Users\cheva\Documents\Klei\OxygenNotIncluded\test / write True / read True / removed True
+[21:46:07.635] [1] [INFO] Test Data Locations / C:\Users\cheva\AppData\Local\Klei\OxygenNotIncluded\test / write True / read True / removed True
+[21:46:07.636] [1] [INFO] Logged into Steam with ID:76561198919251569, NAME:Noob
+[21:46:07.637] [1] [INFO] [Account] Requesting auth ticket from Steam
+[21:46:07.775] [6] [WARNING] 23:46:07 KleiAccount: Exception getting Request Stream:Error: NameResolutionFailure
+[21:46:07.779] [6] [WARNING] 23:46:07 KleiAccount: Exception (retrying in 16 seconds): Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.HttpWebRequest.GetRequestStream () [0x00016] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at ThreadedHttps`1[T].Send (System.Byte[] byteArray, System.Boolean isForce) [0x000c6] in <ba937567317f4bd09b3d9406b79d7e98>:0 
+[21:46:10.824] [8] [INFO] World settings reload complete!
+Unloading 5 Unused Serialized files (Serialized files now loaded: 5)
+Unloading 6705 unused Assets to reduce memory usage. Loaded Objects now: 78603.
+Total: 73.400900 ms (FindLiveObjects: 5.269800 ms CreateObjectMapping: 3.040400 ms MarkObjects: 61.714300 ms  DeleteObjects: 3.376100 ms)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 5)
+UnloadTime: 5.441200 ms
+Curl error 6: Could not resolve host: motd.klei.com
+[21:46:14.452] [1] [WARNING] MOTD Error: failed to fetch web motd. Cannot resolve destination host
+[21:46:14.452] [1] [WARNING] MOTD Error: failed to get web motd json
+[21:46:14.452] [1] [WARNING] MOTD Error: failed to get valid motd data, hiding ui.
+Unloading 2 unused Assets to reduce memory usage. Loaded Objects now: 82827.
+Total: 67.048500 ms (FindLiveObjects: 4.917500 ms CreateObjectMapping: 2.142900 ms MarkObjects: 59.834600 ms  DeleteObjects: 0.152800 ms)
+
+[21:46:14.521] [1] [INFO] -- MAIN MENU -- 
+[21:46:14.653] [1] [INFO] Checking which steam branch we're on. Got: [public]
+[21:46:14.703] [1] [INFO] Screen resolution updated, saving values to prefs: 1280x800 @ 60, fullscreen: FullScreenWindow
+[21:46:23.787] [6] [WARNING] 23:46:23 KleiAccount: Exception getting Request Stream:Error: NameResolutionFailure
+[21:46:23.787] [6] [WARNING] 23:46:23 KleiAccount: Exception (retrying in 32 seconds): Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.HttpWebRequest.GetRequestStream () [0x00016] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at ThreadedHttps`1[T].Send (System.Byte[] byteArray, System.Boolean isForce) [0x000c6] in <ba937567317f4bd09b3d9406b79d7e98>:0 
+[21:46:30.021] [1] [INFO] Game mode changed from Nosweat to Survival
+[21:46:30.021] [1] [INFO] Game mode changed from Survival to Custom
+[21:46:30.021] [1] [INFO] Game mode changed from Custom to Nosweat
+[21:46:41.126] [28] [INFO] storytraits:
+  - storytraits/MegaBrainTank
+  - storytraits/LonelyMinion
+  - storytraits/FossilHunt
+  - storytraits/MorbRoverMaker
+  - storytraits/HijackHeadquarters
+
+
+
+[21:46:41.126] [28] [INFO] WORLDGEN START seed=V-SNDST-C-1836495086-HIJYM31-V7-J3ET5, cluster=expansion1::clusters/VanillaSandstoneCluster
+[21:46:41.130] [28] [INFO] -----------------------------------------------------------
+[21:46:41.130] [28] [INFO] Generating world: expansion1::worlds/VanillaSandstoneDefault
+[21:46:47.173] [28] [INFO] Applied story trait 'storytraits/MegaBrainTank'
+[21:46:47.223] [28] [INFO] Applied story trait 'storytraits/LonelyMinion'
+[21:46:47.326] [28] [INFO] Applied story trait 'storytraits/FossilHunt'
+[21:46:47.489] [28] [INFO] Applied story trait 'storytraits/MorbRoverMaker'
+[21:46:47.726] [28] [INFO] Applied story trait 'storytraits/HijackHeadquarters'
+[21:46:55.795] [6] [WARNING] 23:46:55 KleiAccount: Exception getting Request Stream:Error: NameResolutionFailure
+[21:46:55.796] [6] [WARNING] 23:46:55 KleiAccount: Exception (retrying in 64 seconds): Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.HttpWebRequest.GetRequestStream () [0x00016] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at ThreadedHttps`1[T].Send (System.Byte[] byteArray, System.Boolean isForce) [0x000c6] in <ba937567317f4bd09b3d9406b79d7e98>:0 
+[21:46:56.501] [28] [INFO] -----------------------------------------------------------
+[21:46:56.501] [28] [INFO] Generating world: expansion1::worlds/MediumRadioactiveVanillaWarpPlanet
+[21:46:56.501] [28] [INFO]  - worldtraits: traits/MetalPoor, traits/BouldersMixed
+[21:47:02.404] [28] [WARNING] Invalid cell modification (zero temp with non-zero mass): Cell=11145, EIdx=162, T=0, M=1.04, Oxygen default temp = 300
+[21:47:02.404] [28] [WARNING] Invalid cell modification (zero temp with non-zero mass): Cell=10981, EIdx=162, T=0, M=1.04, Oxygen default temp = 300
+[21:47:02.404] [28] [WARNING] Invalid cell modification (zero temp with non-zero mass): Cell=10982, EIdx=162, T=0, M=1.04, Oxygen default temp = 300
+[21:47:02.404] [28] [WARNING] Invalid cell modification (zero temp with non-zero mass): Cell=10983, EIdx=162, T=0, M=1.04, Oxygen default temp = 300
+[21:47:02.404] [28] [WARNING] Invalid cell modification (zero temp with non-zero mass): Cell=10985, EIdx=162, T=0, M=1.04, Oxygen default temp = 300
+[21:47:02.404] [28] [WARNING] Invalid cell modification (zero temp with non-zero mass): Cell=10986, EIdx=162, T=0, M=1.04, Oxygen default temp = 300
+[21:47:02.404] [28] [WARNING] Invalid cell modification (zero temp with non-zero mass): Cell=10980, EIdx=162, T=0, M=1.04, Oxygen default temp = 300
+[21:47:02.556] [28] [INFO] -----------------------------------------------------------
+[21:47:02.556] [28] [INFO] Generating world: expansion1::worlds/TundraMoonlet
+[21:47:02.556] [28] [INFO]  - worldtraits: expansion1::traits/LushCore
+[21:47:03.696] [28] [INFO] -----------------------------------------------------------
+[21:47:03.696] [28] [INFO] Generating world: expansion1::worlds/MarshyMoonlet
+[21:47:03.696] [28] [INFO]  - worldtraits: traits/FrozenCore
+[21:47:05.435] [28] [INFO] -----------------------------------------------------------
+[21:47:05.435] [28] [INFO] Generating world: expansion1::worlds/NiobiumMoonlet
+[21:47:06.611] [28] [INFO] -----------------------------------------------------------
+[21:47:06.611] [28] [INFO] Generating world: expansion1::worlds/MooMoonlet
+[21:47:06.960] [28] [WARNING] Could not place expansion1::poi/genericGravitas/poi_genetics_lab using normal rules, trying relaxed
+[21:47:06.961] [28] [WARNING] Could not place geysers/chlorine_gas using normal rules, trying relaxed
+[21:47:07.907] [28] [INFO] -----------------------------------------------------------
+[21:47:07.907] [28] [INFO] Generating world: expansion1::worlds/WaterMoonlet
+[21:47:10.958] [28] [INFO] -----------------------------------------------------------
+[21:47:10.958] [28] [INFO] Generating world: expansion1::worlds/MiniRegolithMoonlet
+[21:47:11.797] [28] [INFO] -----------------------------------------------------------
+[21:47:11.804] [28] [WARNING] There is no room for a Space POI in ring range [2, 3] with pois: ArtifactSpacePOI_GravitasSpaceStation1
+ - ArtifactSpacePOI_GravitasSpaceStation4
+ - ArtifactSpacePOI_GravitasSpaceStation6
+[21:47:11.804] [28] [WARNING] There is no room for a Space POI in ring range [9, 11] with pois: ArtifactSpacePOI_RussellsTeapot
+[21:47:11.804] [28] [WARNING] There is no room for a Space POI in ring range [4, 11] with pois: ArtifactSpacePOI_GravitasSpaceStation2
+ - ArtifactSpacePOI_GravitasSpaceStation3
+ - ArtifactSpacePOI_GravitasSpaceStation5
+ - ArtifactSpacePOI_GravitasSpaceStation7
+ - ArtifactSpacePOI_GravitasSpaceStation8
+[21:47:11.804] [28] [WARNING] There is no room for a Space POI in ring range [4, 11] with pois: ArtifactSpacePOI_GravitasSpaceStation2
+ - ArtifactSpacePOI_GravitasSpaceStation3
+ - ArtifactSpacePOI_GravitasSpaceStation5
+ - ArtifactSpacePOI_GravitasSpaceStation7
+ - ArtifactSpacePOI_GravitasSpaceStation8
+[21:47:11.805] [28] [INFO] -----------------------------------------------------------
+[21:47:11.805] [28] [INFO] WORLDGEN COMPLETE (took 30.68s)
+
+
+
+Unloading 1 Unused Serialized files (Serialized files now loaded: 5)
+Unloading 22 unused Assets to reduce memory usage. Loaded Objects now: 83458.
+Total: 72.661100 ms (FindLiveObjects: 5.568300 ms CreateObjectMapping: 2.159600 ms MarkObjects: 64.744900 ms  DeleteObjects: 0.187800 ms)
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 5)
+UnloadTime: 2.580700 ms
+Unloading 111 unused Assets to reduce memory usage. Loaded Objects now: 106662.
+Total: 108.636200 ms (FindLiveObjects: 6.358100 ms CreateObjectMapping: 4.117600 ms MarkObjects: 97.902200 ms  DeleteObjects: 0.257900 ms)
+
+[21:47:12.676] [1] [INFO] Attempting to start a new game with current world gen
+[21:47:14.364] [1] [INFO] Attempt success
+[21:47:14.431] [1] [INFO] 78.38715 Level Loaded.... backend
+Shader warmup: 76 shaders 322 combinations 0.283s
+[21:47:16.193] [33] [WARNING] 23:47:16 KleiMetrics: Exception getting Request Stream:Error: NameResolutionFailure
+[21:47:16.193] [33] [WARNING] 23:47:16 KleiMetrics: Exception (retrying in 16 seconds): Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.HttpWebRequest.GetRequestStream () [0x00016] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at ThreadedHttps`1[T].Send (System.Byte[] byteArray, System.Boolean isForce) [0x000c6] in <ba937567317f4bd09b3d9406b79d7e98>:0 
+[21:47:16.194] [1] [INFO] -- GAME --
+[21:47:16.196] [1] [INFO] [InterfaceTool] Initializing configs with values of DefaultKey: Invalid Configs: 3
+[21:47:16.200] [1] [INFO] [InterfaceTool] Pushing config with key: Invalid
+[21:47:16.266] [1] [INFO] Timelapse.OnNewDay but worldsToScreenshot is not empty
+[21:47:16.895] [1] [INFO] Checking which steam branch we're on. Got: [public]
+[21:47:17.227] [1] [WARNING] world Asteroid has invalid season VanillaSandstoneDefaultMeteorShowers
+[21:47:17.228] [1] [WARNING] world Asteroid has invalid season MediumRadioactiveVanillaWarpPlanetMeteorShowers
+[21:47:17.374] [1] [INFO] Screen resolution updated, saving values to prefs: 1280x800 @ 60, fullscreen: FullScreenWindow
+[21:47:32.196] [33] [WARNING] 23:47:32 KleiMetrics: Exception getting Request Stream:Error: NameResolutionFailure
+[21:47:32.198] [33] [WARNING] 23:47:32 KleiMetrics: Exception (retrying in 32 seconds): Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.HttpWebRequest.GetRequestStream () [0x00016] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at ThreadedHttps`1[T].Send (System.Byte[] byteArray, System.Boolean isForce) [0x000c6] in <ba937567317f4bd09b3d9406b79d7e98>:0 
+[21:47:59.798] [6] [WARNING] 23:47:59 KleiAccount: Exception getting Request Stream:Error: NameResolutionFailure
+[21:47:59.798] [6] [WARNING] 23:47:59 KleiAccount: Max Retries (3) reached. Disabling KleiAccount...
+[21:48:01.814] [41] [WARNING] 23:48:01 KleiMetrics: Exception getting Request Stream:Error: NameResolutionFailure
+[21:48:01.814] [41] [WARNING] 23:48:01 KleiMetrics: Exception (retrying in 16 seconds): Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.HttpWebRequest.GetRequestStream () [0x00016] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at ThreadedHttps`1[T].Send (System.Byte[] byteArray, System.Boolean isForce) [0x000c6] in <ba937567317f4bd09b3d9406b79d7e98>:0 
+[21:48:17.822] [41] [WARNING] 23:48:17 KleiMetrics: Exception getting Request Stream:Error: NameResolutionFailure
+[21:48:17.822] [41] [WARNING] 23:48:17 KleiMetrics: Exception (retrying in 32 seconds): Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.HttpWebRequest.GetRequestStream () [0x00016] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at ThreadedHttps`1[T].Send (System.Byte[] byteArray, System.Boolean isForce) [0x000c6] in <ba937567317f4bd09b3d9406b79d7e98>:0 
+[21:48:18.360] [1] [WARNING] asteroid_flame_outer_kanim ui placeSymbol [ ui ] is missing
+[21:48:18.378] [1] [WARNING] asteroid_flame_outer_kanim ui placeSymbol [ ui ] is missing
+[21:48:19.812] [1] [WARNING] asteroid_flame_outer_kanim ui placeSymbol [ ui ] is missing
+[21:48:20.664] [1] [INFO] WattsonMessage OnActivate
+[21:48:33.464] [1] [INFO] Active Mods (0):
+[21:48:33.750] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\The Scientific Abode.sav]
+[21:48:34.243] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\The Scientific Abode.png
+[21:48:34.666] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\RetiredColonies\The Scientific Abode\00000\Аллюрора
+[21:48:49.827] [41] [WARNING] 23:48:49 KleiMetrics: Exception getting Request Stream:Error: NameResolutionFailure
+[21:48:49.827] [41] [WARNING] 23:48:49 KleiMetrics: Exception (retrying in 64 seconds): Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at System.Net.HttpWebRequest.GetRequestStream () [0x00016] in <cfa413e048c04da594d277ab945af8a8>:0 
+  at ThreadedHttps`1[T].Send (System.Byte[] byteArray, System.Boolean isForce) [0x000c6] in <ba937567317f4bd09b3d9406b79d7e98>:0 
+[21:49:53.835] [41] [WARNING] 23:49:53 KleiMetrics: Exception getting Request Stream:Error: NameResolutionFailure
+[21:49:53.835] [41] [WARNING] 23:49:53 KleiMetrics: Max Retries (3) reached. Disabling KleiMetrics...
+[21:52:02.387] [1] [WARNING] Writing large string Всё, в чём нуждается колония, можно найти в земле. Назначьте дубликантам выкапывание грунта, чтобы мы могли найти еду, природные ресурсы для строительства инфраструктуры, а также освободить полезное место для расширения колонии. Я получаю доступ к инструменту выкапывания нажатием {Hotkey/Dig}, который позволит выбрать область для раскопок.
+Дубликантам необходимо владеть навыками <color=#C38802>Бурения супер-твёрдых пород</color> для добычи абиссалита и <color=#C38802>Бурения супер-пупер-твёрдых пород</color> для добычи алмазов и обсидиана. Без этих навыков раскопки данных ресурсов невозможны. of 1056 bytes
+[21:52:02.566] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\The Scientific Abode.sav]
+[21:52:03.042] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\The Scientific Abode.png
+[21:56:21.211] [1] [INFO] OnDeath  -- Роуэн has died!
+[21:56:21.236] [1] [INFO] OnDeath  -- Каталина has died!
+[22:01:48.151] [1] [INFO] Timelapse.OnNewDay but worldsToScreenshot is not empty
+[22:01:49.839] [1] [INFO] Average frame time: 0.01735942
+[22:01:50.230] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 2.sav]
+[22:01:50.758] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 2.png
+[22:11:42.940] [1] [INFO] Timelapse.OnNewDay but worldsToScreenshot is not empty
+[22:11:44.629] [1] [INFO] Average frame time: 0.01669171
+[22:11:44.858] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 3.sav]
+[22:11:45.376] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 3.png
+[22:13:24.645] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\RetiredColonies\The Scientific Abode\00000\Аллюрора
+[22:18:01.864] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\The Scientific Abode.sav]
+[22:18:02.380] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\The Scientific Abode.png
+[22:18:12.692] [1] [INFO] Timelapse.OnNewDay but worldsToScreenshot is not empty
+[22:18:14.397] [1] [INFO] Average frame time: 0.01713662
+[22:18:14.637] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 4.sav]
+[22:18:15.147] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 4.png
+[22:23:13.671] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\RetiredColonies\The Scientific Abode\00000\Аллюрора
+[22:28:13.511] [1] [INFO] Timelapse.OnNewDay but worldsToScreenshot is not empty
+[22:28:15.214] [1] [INFO] Average frame time: 0.01925132
+[22:28:15.645] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 5.sav]
+[22:28:16.181] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 5.png
+[22:29:18.857] [1] [WARNING] Missing prefab: Filter
+[22:29:18.857] [1] [WARNING] Missing prefab: Filter
+[22:29:18.857] [1] [WARNING] Missing prefab: Filter
+[22:29:18.876] [1] [WARNING] Missing prefab: CombustibleLiquid
+[22:29:18.876] [1] [WARNING] Missing prefab: CombustibleLiquid
+[22:29:18.876] [1] [WARNING] Missing prefab: CombustibleLiquid
+[22:33:14.775] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\RetiredColonies\The Scientific Abode\00000\Аллюрора
+[22:34:02.051] [1] [WARNING] body_comp_default_kanim ui placeSymbol [ ui ] is missing
+[22:34:09.997] [1] [WARNING] body_comp_default_kanim ui placeSymbol [ ui ] is missing
+[22:35:32.434] [1] [WARNING] body_comp_default_kanim ui placeSymbol [ ui ] is missing
+[22:35:41.466] [1] [WARNING] body_comp_default_kanim ui placeSymbol [ ui ] is missing
+[22:38:35.708] [1] [INFO] Timelapse.OnNewDay but worldsToScreenshot is not empty
+[22:38:37.396] [1] [INFO] Average frame time: 0.01735922
+[22:38:37.830] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 6.sav]
+[22:38:38.359] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 6.png
+[22:41:08.348] [1] [INFO] SetAchievement BASIC_COMFORTS False
+[22:41:08.348] [1] [INFO] StoreStats True
+[22:44:22.105] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\RetiredColonies\The Scientific Abode\00000\Аллюрора
+[22:46:19.796] [1] [INFO] Timelapse.OnNewDay but worldsToScreenshot is not empty
+[22:46:21.498] [1] [INFO] Average frame time: 0.01880594
+[22:46:21.955] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 7.sav]
+[22:46:22.504] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 7.png
+[22:48:01.816] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\RetiredColonies\The Scientific Abode\00000\Аллюрора
+[22:49:41.977] [1] [INFO] Timelapse.OnNewDay but worldsToScreenshot is not empty
+[22:49:43.664] [1] [INFO] Average frame time: 0.01702556
+[22:49:44.133] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 8.sav]
+[22:49:44.679] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 8.png
+[22:52:44.722] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\RetiredColonies\The Scientific Abode\00000\Аллюрора
+[22:54:43.963] [1] [INFO] Timelapse.OnNewDay but worldsToScreenshot is not empty
+[22:54:45.867] [1] [INFO] Average frame time: 0.01735912
+[22:54:46.343] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 9.sav]
+[22:54:46.899] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 9.png
+[22:56:30.690] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\RetiredColonies\The Scientific Abode\00000\Аллюрора
+[22:58:21.658] [1] [INFO] Timelapse.OnNewDay but worldsToScreenshot is not empty
+[22:58:23.366] [1] [INFO] Average frame time: 0.01891732
+[22:58:23.632] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 10.sav]
+[22:58:24.224] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 10.png
+[23:00:02.790] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\RetiredColonies\The Scientific Abode\00000\Аллюрора
+[23:02:03.608] [1] [INFO] Timelapse.OnNewDay but worldsToScreenshot is not empty
+[23:02:05.300] [1] [INFO] Average frame time: 0.01958494
+[23:02:05.800] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 11.sav]
+[23:02:06.360] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 11.png
+[23:03:45.172] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\RetiredColonies\The Scientific Abode\00000\Аллюрора
+[23:05:25.142] [1] [INFO] Timelapse.OnNewDay but worldsToScreenshot is not empty
+[23:05:26.835] [1] [INFO] Average frame time: 0.01780451
+[23:05:26.845] [1] [INFO] Deleting old autosave: C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 2.sav
+[23:05:27.342] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 12.sav]
+[23:05:27.907] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 12.png
+[23:07:07.100] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\RetiredColonies\The Scientific Abode\00000\Аллюрора
+[23:09:34.552] [1] [INFO] Timelapse.OnNewDay but worldsToScreenshot is not empty
+[23:09:36.243] [1] [INFO] Average frame time: 0.01813857
+[23:09:36.253] [1] [INFO] Deleting old autosave: C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 3.sav
+[23:09:36.755] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 13.sav]
+[23:09:37.331] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 13.png
+[23:10:32.197] [1] [WARNING] Failed to Unsubscribe event handler: StateMachineController+<>c.Void <.cctor>b__31_0(StateMachineController, System.Object)
+Not subscribed to event
+[23:10:32.197] [1] [WARNING] Failed to Unsubscribe event handler: StateMachineController+<>c.Void <.cctor>b__31_0(StateMachineController, System.Object)
+Not subscribed to event
+[23:11:15.890] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\RetiredColonies\The Scientific Abode\00000\Аллюрора
+[23:14:45.233] [1] [INFO] Timelapse.OnNewDay but worldsToScreenshot is not empty
+[23:14:47.262] [1] [INFO] Average frame time: 0.02314557
+[23:14:47.269] [1] [INFO] Deleting old autosave: C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 4.sav
+[23:14:47.781] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 14.sav]
+[23:14:48.370] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\auto_save\The Scientific Abode Cycle 14.png
+[23:14:52.096] [1] [WARNING] Atlas overflow: (startIndex=2)
+2: body_swap_0
+3: anim_bionic_0
+4: gloves_bionic_0
+5: shoes_bionic_0
+6: hair_swap_0
+7: top_bionic_0
+8: pickupdrop_gun_0
+9: hat_swap_0
+10: anim_blinks_0
+11: head_swap_0
+12: pants_bionic_0
+13: anim_mouth_flap_0
+
+[23:16:26.640] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\RetiredColonies\The Scientific Abode\00000\Аллюрора
+[23:17:05.658] [1] [INFO] Saved to [C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\The Scientific Abode.sav]
+[23:17:06.240] [1] [INFO] Saving screenshot to C:\Users\cheva\Documents\Klei\OxygenNotIncluded\cloud_save_files\76561198919251569\The Scientific Abode\The Scientific Abode.png
+Game.OnApplicationQuit()
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
